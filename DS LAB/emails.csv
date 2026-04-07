@@ -1,0 +1,7 @@
+email_text,label
+Hello this is a legitimate email, not_spam
+Get rich quick!,spam
+Important meeting tomorrow.,not_spam
+Another important announcement.,not_spam
+Win a free trip!,spam
+Claim your prize now!,spam
